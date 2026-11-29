@@ -267,7 +267,7 @@ window.DAI_PROGRAM = {
       "title": "Welcome Reception",
       "day": "2026-11-30",
       "start": "18:00",
-      "end": "21:00",
+      "end": "20:00",
       "timeLabel": "Cruise",
       "location": "Victoria Harbour cruise, departing from Hung Hom Pier",
       "notes": [
