@@ -245,7 +245,7 @@ window.DAI_PROGRAM = {
       "title": "Poster Session 2B and Afternoon Break",
       "day": "2026-12-02",
       "start": "15:45",
-      "end": "16:10",
+      "end": "16:00",
       "location": "Herman Hu Concourse",
       "talkTitle": "",
       "host": "TBD"
@@ -255,8 +255,8 @@ window.DAI_PROGRAM = {
       "type": "other",
       "title": "Closing Remarks",
       "day": "2026-12-02",
-      "start": "17:30",
-      "end": "17:39",
+      "start": "17:20",
+      "end": "17:29",
       "location": "LT1",
       "talkTitle": "",
       "host": "Minming Li"
@@ -497,8 +497,8 @@ window.DAI_PROGRAM = {
       "type": "paper",
       "title": "Auctions, Games and Incentives",
       "day": "2026-12-02",
-      "start": "16:15",
-      "end": "17:25",
+      "start": "16:05",
+      "end": "17:15",
       "location": "LT4",
       "host": "Weiwen Liu"
     },
@@ -507,8 +507,8 @@ window.DAI_PROGRAM = {
       "type": "paper",
       "title": "Evidence, Retrieval and Reasoning / Federated and Distributed Learning",
       "day": "2026-12-02",
-      "start": "16:15",
-      "end": "17:15",
+      "start": "16:05",
+      "end": "17:05",
       "location": "Y4302",
       "host": "Youzhi Zhang"
     },
@@ -517,8 +517,8 @@ window.DAI_PROGRAM = {
       "type": "paper",
       "title": "Multi-Agent Learning and Coordination",
       "day": "2026-12-02",
-      "start": "16:15",
-      "end": "17:15",
+      "start": "16:05",
+      "end": "17:05",
       "location": "LT3",
       "host": "Chaoran Li"
     },
@@ -527,8 +527,8 @@ window.DAI_PROGRAM = {
       "type": "paper",
       "title": "Agent Systems, Tools and Workflows / Agent Memory and Continual Learning",
       "day": "2026-12-02",
-      "start": "16:15",
-      "end": "17:25",
+      "start": "16:05",
+      "end": "17:15",
       "location": "LT1",
       "host": "Fang Kong"
     },
@@ -579,8 +579,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-18",
       "day": "2026-12-02",
-      "start": "16:45",
-      "end": "16:55",
+      "start": "16:35",
+      "end": "16:45",
       "status": "listed"
     },
     {
@@ -601,8 +601,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-19",
       "day": "2026-12-02",
-      "start": "16:15",
-      "end": "16:25",
+      "start": "16:05",
+      "end": "16:15",
       "status": "listed"
     },
     {
@@ -645,8 +645,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-18",
       "day": "2026-12-02",
-      "start": "17:05",
-      "end": "17:15",
+      "start": "16:55",
+      "end": "17:05",
       "status": "listed"
     },
     {
@@ -667,8 +667,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-17",
       "day": "2026-12-02",
-      "start": "16:15",
-      "end": "16:25",
+      "start": "16:05",
+      "end": "16:15",
       "status": "listed"
     },
     {
@@ -722,8 +722,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-18",
       "day": "2026-12-02",
-      "start": "16:25",
-      "end": "16:35",
+      "start": "16:15",
+      "end": "16:25",
       "status": "listed"
     },
     {
@@ -843,8 +843,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-20",
       "day": "2026-12-02",
-      "start": "17:05",
-      "end": "17:15",
+      "start": "16:55",
+      "end": "17:05",
       "status": "listed"
     },
     {
@@ -931,8 +931,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-20",
       "day": "2026-12-02",
-      "start": "16:15",
-      "end": "16:25",
+      "start": "16:05",
+      "end": "16:15",
       "status": "listed"
     },
     {
@@ -975,8 +975,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-18",
       "day": "2026-12-02",
-      "start": "16:55",
-      "end": "17:05",
+      "start": "16:45",
+      "end": "16:55",
       "status": "listed"
     },
     {
@@ -997,8 +997,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-17",
       "day": "2026-12-02",
-      "start": "16:25",
-      "end": "16:35",
+      "start": "16:15",
+      "end": "16:25",
       "status": "listed"
     },
     {
@@ -1096,8 +1096,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-20",
       "day": "2026-12-02",
-      "start": "16:45",
-      "end": "16:55",
+      "start": "16:35",
+      "end": "16:45",
       "status": "listed"
     },
     {
@@ -1140,8 +1140,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-20",
       "day": "2026-12-02",
-      "start": "16:25",
-      "end": "16:35",
+      "start": "16:15",
+      "end": "16:25",
       "status": "listed"
     },
     {
@@ -1173,8 +1173,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-19",
       "day": "2026-12-02",
-      "start": "16:35",
-      "end": "16:45",
+      "start": "16:25",
+      "end": "16:35",
       "status": "listed"
     },
     {
@@ -1272,8 +1272,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-19",
       "day": "2026-12-02",
-      "start": "16:25",
-      "end": "16:35",
+      "start": "16:15",
+      "end": "16:25",
       "status": "listed"
     },
     {
@@ -1305,8 +1305,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-19",
       "day": "2026-12-02",
-      "start": "17:05",
-      "end": "17:15",
+      "start": "16:55",
+      "end": "17:05",
       "status": "listed"
     },
     {
@@ -1316,8 +1316,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-20",
       "day": "2026-12-02",
-      "start": "17:15",
-      "end": "17:25",
+      "start": "17:05",
+      "end": "17:15",
       "status": "listed"
     },
     {
@@ -1404,8 +1404,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-18",
       "day": "2026-12-02",
-      "start": "16:15",
-      "end": "16:25",
+      "start": "16:05",
+      "end": "16:15",
       "status": "listed"
     },
     {
@@ -1415,8 +1415,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-20",
       "day": "2026-12-02",
-      "start": "16:55",
-      "end": "17:05",
+      "start": "16:45",
+      "end": "16:55",
       "status": "listed"
     },
     {
@@ -1525,8 +1525,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-19",
       "day": "2026-12-02",
-      "start": "16:45",
-      "end": "16:55",
+      "start": "16:35",
+      "end": "16:45",
       "status": "listed"
     },
     {
@@ -1580,8 +1580,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-17",
       "day": "2026-12-02",
-      "start": "16:45",
-      "end": "16:55",
+      "start": "16:35",
+      "end": "16:45",
       "status": "listed"
     },
     {
@@ -1646,8 +1646,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-18",
       "day": "2026-12-02",
-      "start": "16:35",
-      "end": "16:45",
+      "start": "16:25",
+      "end": "16:35",
       "status": "listed"
     },
     {
@@ -1668,8 +1668,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-19",
       "day": "2026-12-02",
-      "start": "16:55",
-      "end": "17:05",
+      "start": "16:45",
+      "end": "16:55",
       "status": "listed"
     },
     {
@@ -1844,8 +1844,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-17",
       "day": "2026-12-02",
-      "start": "16:35",
-      "end": "16:45",
+      "start": "16:25",
+      "end": "16:35",
       "status": "listed"
     },
     {
@@ -1921,8 +1921,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-17",
       "day": "2026-12-02",
-      "start": "17:05",
-      "end": "17:15",
+      "start": "16:55",
+      "end": "17:05",
       "status": "listed"
     },
     {
@@ -1943,8 +1943,8 @@ window.DAI_PROGRAM = {
       "track": "Research",
       "session": "session-20",
       "day": "2026-12-02",
-      "start": "16:35",
-      "end": "16:45",
+      "start": "16:25",
+      "end": "16:35",
       "status": "listed"
     },
     {
@@ -2097,8 +2097,8 @@ window.DAI_PROGRAM = {
       "track": "AI Paper",
       "session": "session-17",
       "day": "2026-12-02",
-      "start": "16:55",
-      "end": "17:05",
+      "start": "16:45",
+      "end": "16:55",
       "status": "listed"
     },
     {
@@ -2174,8 +2174,8 @@ window.DAI_PROGRAM = {
       "track": "Sister Conference",
       "session": "session-17",
       "day": "2026-12-02",
-      "start": "17:15",
-      "end": "17:25",
+      "start": "17:05",
+      "end": "17:15",
       "status": "TBD"
     }
   ],
