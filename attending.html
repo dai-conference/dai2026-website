@@ -47,6 +47,9 @@
     .social-event-facts dd { margin: 0; color: var(--text); }
     .social-event-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
     .social-event-link { color: var(--heading); font-size: 14px; font-weight: 600; }
+    .cruise-photo { margin-top: 16px; }
+    .cruise-photo summary { color: var(--heading); font-size: 14px; cursor: pointer; }
+    .cruise-photo[open] summary { margin-bottom: 10px; }
     .social-event-photo { margin: 0; }
     .social-event-photo img { width: 100%; height: auto; display: block; }
     .social-event-photo figcaption { margin-top: 10px; font-size: 12px; line-height: 1.5; color: var(--text-muted); }
@@ -228,23 +231,37 @@
         <div class="social-event-layout">
           <div class="social-event-copy">
             <h3>Victoria Harbour Cruise</h3>
-            <p>Join us for an evening cruise on Victoria Harbour, with a buffet and drinks on board. The cruise departs from Hung Hom Pier.</p>
+            <p>Join us for an evening cruise on Victoria Harbour, with a buffet and drinks on board.</p>
             <dl class="social-event-facts">
               <div><dt>Date</dt><dd>Monday, 30 November 2026</dd></div>
-              <div><dt>Departure</dt><dd>Hung Hom Pier</dd></div>
+              <div><dt>Boarding pier</dt><dd><strong>Hung Hom (North) Ferry Pier</strong> (<span lang="zh-Hant">紅磡（北）渡輪碼頭</span>), Wa Shun Street (<span lang="zh-Hant">華信街</span>).</dd></div>
               <div><dt>Boarding</dt><dd>17:40&ndash;17:55</dd></div>
               <div><dt>Cruise</dt><dd>18:00&ndash;20:00, including buffet and drinks.</dd></div>
-              <div><dt>Transport</dt><dd>Coaches to Hung Hom Pier depart at approximately 17:00 from <a class="social-event-link" href="#shuttle-bus-pickup">outside CityU Lodge on To Yuen Street</a>.</dd></div>
+              <div><dt>Transport</dt><dd>Coaches to the pier depart at approximately 17:00 from <a class="social-event-link" href="#shuttle-bus-pickup">outside CityU Lodge on To Yuen Street</a>.</dd></div>
             </dl>
             <div class="social-event-links">
-              <a class="social-event-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hung+Hom+Ferry+Pier,+Hong+Kong" aria-label="Find Hung Hom Pier on Google Maps">View on Google Maps <span aria-hidden="true">&nearr;</span></a>
+              <a class="social-event-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hung+Hom+(North)+Ferry+Pier,+Wa+Shun+Street,+Hong+Kong" aria-label="Find Hung Hom (North) Ferry Pier on Google Maps">View on Google Maps <span aria-hidden="true">&nearr;</span></a>
               <a class="social-event-link" href="program.html#rec">View in program <span aria-hidden="true">&rarr;</span></a>
             </div>
           </div>
-          <figure class="social-event-photo">
-            <img src="assets/victoria-harbour-night-cruise-wide.webp" width="1600" height="1067" alt="A complete red-sailed junk boat on Victoria Harbour, with open water and Hong Kong's illuminated skyline at night" loading="lazy" decoding="async">
-            <figcaption>Victoria Harbour night cruise, illustrative photo. Photo by <a href="https://www.pexels.com/photo/night-view-of-hong-kong-skyline-with-traditional-junk-boat-35851143/">Boj&aacute;na No&eacute;mi Moln&aacute;r / Pexels</a>, <a href="https://www.pexels.com/license/">Pexels License</a>.</figcaption>
-          </figure>
+          <div>
+            <figure class="floor-plan-map" id="reception-boarding-map">
+              <a href="assets/reception-boarding-pier.png">
+                <img src="assets/reception-boarding-pier.png" width="1080" height="966" alt="Welcome reception boarding map. The red pin marks Hung Hom (North) Ferry Pier on Wa Shun Street, southeast of Hung Hom Urban Park." loading="lazy" decoding="async">
+              </a>
+              <figcaption>
+                <a href="assets/reception-boarding-pier.png">Open full-size boarding map</a>
+                <span>Map &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></span>
+              </figcaption>
+            </figure>
+            <details class="cruise-photo">
+              <summary>View the Victoria Harbour cruise photo</summary>
+              <figure class="social-event-photo">
+                <img src="assets/victoria-harbour-night-cruise-wide.webp" width="1600" height="1067" alt="A complete red-sailed junk boat on Victoria Harbour, with open water and Hong Kong's illuminated skyline at night" loading="lazy" decoding="async">
+                <figcaption>Victoria Harbour night cruise, illustrative photo. Photo by <a href="https://www.pexels.com/photo/night-view-of-hong-kong-skyline-with-traditional-junk-boat-35851143/">Boj&aacute;na No&eacute;mi Moln&aacute;r / Pexels</a>, <a href="https://www.pexels.com/license/">Pexels License</a>.</figcaption>
+              </figure>
+            </details>
+          </div>
         </div>
       </section>
 
